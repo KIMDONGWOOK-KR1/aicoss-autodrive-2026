@@ -1,0 +1,8 @@
+# 개인 노트북용 (Python 3.12). 차량에는 autocar3g가 미리 설치되어 있다.
+# 버전은 고정하지 않았다. 대회 교육에서 쓰는 버전이 정해지면 맞춘다.
+
+autocar3g        # 차량 제어 라이브러리 (PC에서 원격 제어할 때)
+opencv-python    # 영상 녹화, 프레임 추출
+numpy
+tensorflow       # 주행 모델 학습 (Keras)
+ultralytics      # 객체 인식 모델 학습 (YOLOv8)
