@@ -17,12 +17,9 @@ Pickup zone과 Delivery zone 표지를 인식하는 모델을 만든다. 이미�
 yolo detect train model=yolov8n.pt data=data.yaml epochs=100 imgsz=640 batch=16
 ```
 
-## 대회 전 할 일
+## 할 일
 
-- [ ] 제조사 저장소의 `04. Object Detect` 문서 읽기
-- [ ] Yolo Label을 받아 실행해 보기
-- [ ] 아무 이미지로나 YOLOv8n 학습을 Colab에서 끝까지 한 번 돌려 보기 (데이터 폴더 구조, `data.yaml`, 학습, `best.pt` 받기)
-- [ ] 학습 노트북을 `notebooks/`에 두기
+[docs/todo.md](../docs/todo.md)의 "객체 탐지" 칸에 있다.
 
 ## 통합 코드와 맞출 것
 
